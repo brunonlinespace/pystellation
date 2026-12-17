@@ -1,0 +1,21 @@
+{
+  "id": "pystellation",
+  "name": "Pystellation",
+  "version": "0.3.4",
+  "publisher_id": "brunonlinespace",
+  "portable_command": [
+    "main.py"
+  ],
+  "icon": "pystellation/assets/pystellation_logo.png",
+  "description": "Python Source Visualiser",
+  "repository": "https://github.com/pythoine/pystellation",
+  "desktop_id": "pystellation",
+  "appstream_id": "io.github.brunonlinespace.pystellation",
+  "component_kind": "extension",
+  "capabilities": {
+    "routing": false,
+    "open": false,
+    "create": false
+  },
+  "extensions": []
+}
