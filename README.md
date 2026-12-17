@@ -29,7 +29,7 @@ The analysed project remains source data only. Pystellation does not import targ
     <img
       src="pystellation/assets/pystellation_screenshot.png"
       alt="Pystellation"
-      width="400"
+      width="600"
     >
   </a>
 </p>
